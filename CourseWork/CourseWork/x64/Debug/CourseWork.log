@@ -1,0 +1,3 @@
+﻿  CW.cpp
+C:\Users\user\Desktop\university\OOP\Course Work\CourseWork\CourseWork\CW.cpp(189,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  CourseWork.vcxproj -> C:\Users\user\Desktop\university\OOP\Course Work\CourseWork\x64\Debug\CourseWork.exe
